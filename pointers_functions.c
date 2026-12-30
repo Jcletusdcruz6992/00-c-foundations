@@ -16,7 +16,7 @@ void swap(int *x, int *y){
 
 
 int min_max(const int *data, int len, int *min, int *max){
-if(data==NULL || min==NULL|| max==NULL){
+if(data==NULL || min==NULL|| max==NULL || len<0 ){
     return -1;
 }
 
