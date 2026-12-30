@@ -16,6 +16,7 @@ void swap(int *x, int *y){
 
 
 int min_max(const int *data, int len, int *min, int *max){
+printf("in min_max: %d\n", (int)sizeof(data));    // first line of min_max
 if(data==NULL || min==NULL|| max==NULL || len<=0 ){
     return -1;
 }
@@ -42,6 +43,7 @@ int main(){
 
 int num_arr[]={2,9,17,21,32,65,4,3,2,7,98,89,65,37,66,72,16};
 int arr_len=sizeof(num_arr)/sizeof(num_arr[0]);
+printf("in main: %d\n", (int)sizeof(num_arr));    // in main
 int a =17,b=19;
 int max=0,min=0;
 printf("Value without any swap: a=%d and b=%d \n",a,b);
