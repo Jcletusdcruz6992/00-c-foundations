@@ -40,7 +40,7 @@ return 0;
 
 int main(){
 
-int num_arr[]={2,7,9,19,32,65,87,91,3,2,4,55,7,11,1,9,10,10};
+int num_arr[]={0};
 int arr_len=sizeof(num_arr)/sizeof(num_arr[0]);
 int a =17,b=19;
 int max=0,min=0;
@@ -49,10 +49,10 @@ swap_wrong(a,b);
 printf("Value after performing swap_wrong: a=%d and b=%d \n",a,b);
 swap(&a,&b);
 printf("Value after performing pointer swap: a=%d and b=%d \n",a,b);
-
-if(min_max(num_arr,arr_len,&min,&max)==-1)
+int return_value=min_max(num_arr,arr_len,&min,&max);
+if(return_value==-1)
 {
-    printf("An error occured as the data array is empty ");
+    printf("Invalid input to min_max\n");
 }
 printf("Min=%d and Max =%d \n",min,max);
 return 0;
