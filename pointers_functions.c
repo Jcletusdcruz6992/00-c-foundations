@@ -16,7 +16,7 @@ void swap(int *x, int *y){
 
 
 int min_max(const int *data, int len, int *min, int *max){
-if(data==NULL || min==NULL|| max==NULL || len<0 ){
+if(data==NULL || min==NULL|| max==NULL || len<=0 ){
     return -1;
 }
 
@@ -49,7 +49,14 @@ swap_wrong(a,b);
 printf("Value after performing swap_wrong: a=%d and b=%d \n",a,b);
 swap(&a,&b);
 printf("Value after performing pointer swap: a=%d and b=%d \n",a,b);
-min_max(num_arr,arr_len,&min,&max);
+
+if(min_max(num_arr,arr_len,&min,&max)==-1)
+{
+    printf("An error occured as the data array is empty ");
+}
+else{
+    min_max(num_arr,arr_len,&min,&max);
+}
 printf("Min=%d and Max =%d \n",min,max);
 return 0;
 
