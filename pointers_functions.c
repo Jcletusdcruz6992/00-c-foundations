@@ -54,9 +54,6 @@ if(min_max(num_arr,arr_len,&min,&max)==-1)
 {
     printf("An error occured as the data array is empty ");
 }
-else{
-    min_max(num_arr,arr_len,&min,&max);
-}
 printf("Min=%d and Max =%d \n",min,max);
 return 0;
 
