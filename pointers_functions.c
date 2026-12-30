@@ -40,7 +40,7 @@ return 0;
 
 int main(){
 
-int num_arr[]={0};
+int num_arr[]={2,9,17,21,32,65,4,3,2,7,98,89,65,37,66,72,16};
 int arr_len=sizeof(num_arr)/sizeof(num_arr[0]);
 int a =17,b=19;
 int max=0,min=0;
