@@ -54,7 +54,10 @@ if(return_value==-1)
 {
     printf("Invalid input to min_max\n");
 }
+else{
 printf("Min=%d and Max =%d \n",min,max);
+}
+
 return 0;
 
 }
